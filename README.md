@@ -18,6 +18,7 @@ Merge, split, compress, and convert PDF files through a clean and user-friendly 
 ---
 
 ##  Demo Screenshots
+<br/><br/>
 
 <div align="center">
 
@@ -26,13 +27,13 @@ Merge, split, compress, and convert PDF files through a clean and user-friendly 
 <img src="screenshots/Image_1.png" alt="Short Life Homepage" width="95%"/>
 
 <br/><br/>
-
+<br/><br/>
 ###  How It Works
 
 <img src="screenshots/Image_2.png" alt="Short Life Workflow" width="95%"/>
 
 <br/><br/>
-
+<br/><br/>
 ###  Pricing Plans
 
 <img src="screenshots/Image_3.png" alt="Short Life Pricing Plans" width="95%"/>
@@ -83,9 +84,9 @@ The project is developed using the following technologies:
 - **ScrollReveal** – Scroll-based animations.
 - **Google Fonts** – Website typography.
 
-## 🔋 Features
+## Features
 
-### 📄 PDF Utilities
+###  PDF Utilities
 
 - **Merge PDF:** Combine multiple PDF documents into one.
 - **Split PDF:** Extract selected pages from PDF files.
@@ -94,7 +95,7 @@ The project is developed using the following technologies:
 - **PDF to JPG:** Convert PDF pages into images.
 - **Edit PDF:** A dedicated interface for PDF editing tools.
 
-### 🎨 User Interface
+###  User Interface
 
 - Modern and clean landing page.
 - Responsive website layout.
@@ -106,7 +107,7 @@ The project is developed using the following technologies:
 - Testimonials section.
 - Frequently Asked Questions (FAQ).
 
-## 📂 Project Structure
+## Project Structure
 
 ```text
 Short-Life/
@@ -130,7 +131,7 @@ Short-Life/
 └── README.md
 ```
 
-## 🚀 Getting Started
+##  Getting Started
 
 Follow these instructions to run the project locally.
 
@@ -167,7 +168,7 @@ code .
 - Select **Open with Live Server**.
 - Your website will open in your browser.
 
-## 🔮 Future Improvements
+##  Future Improvements
 
 Some improvements planned for the project:
 
@@ -177,7 +178,7 @@ Some improvements planned for the project:
 - Enhance mobile responsiveness.
 - Improve overall performance and usability.
 
-## 👨‍💻 Author
+##  Author
 
 **Kabi R Joshi**
 
