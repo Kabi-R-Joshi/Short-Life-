@@ -8,14 +8,6 @@
 
 Merge, split, compress, and convert PDF files through a clean and user-friendly interface.
 
-<br/>
-
-![GitHub repo size](https://img.shields.io/github/repo-size/Kabi-R-Joshi/Short-Life-?style=for-the-badge&color=16a085)
-![GitHub stars](https://img.shields.io/github/stars/Kabi-R-Joshi/Short-Life-?style=for-the-badge)
-![GitHub forks](https://img.shields.io/github/forks/Kabi-R-Joshi/Short-Life-?style=for-the-badge)
-![GitHub license](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)
-
-<br/>
 
 <a href="https://github.com/Kabi-R-Joshi/Short-Life-">
 <strong>➥ Explore Repository</strong>
